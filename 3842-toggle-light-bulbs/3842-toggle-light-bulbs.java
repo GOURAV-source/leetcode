@@ -5,7 +5,7 @@ class Solution {
             cnt[x]++;
         List<Integer> ans = new ArrayList<>();
         for (int i = 1; i <= 100; i++) {
-            if ((cnt[i] & 1) == 1)
+            if ((cnt[i]%2) != 0)
                 ans.add(i);
         }
         return ans;
